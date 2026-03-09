@@ -1,0 +1,8 @@
+prefix=/home/cwkj/cwkj_ws/src/yaw_align_ws/install
+
+Name: test_branch
+Description: Description of test_branch
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

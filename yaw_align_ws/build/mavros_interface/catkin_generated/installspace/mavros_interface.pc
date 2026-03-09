@@ -1,0 +1,8 @@
+prefix=/home/cwkj/cwkj_ws/src/yaw_align_ws/install
+
+Name: mavros_interface
+Description: Description of mavros_interface
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

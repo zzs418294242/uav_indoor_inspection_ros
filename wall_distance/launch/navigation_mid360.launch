@@ -1,0 +1,14 @@
+<launch>
+	
+    <include file="$(find livox_ros_driver2)/launch/msg_MID360.launch" />
+    
+    <include file="$(find slam_navigation)/launch/test_location.launch" />
+
+    <include file="$(find navigation)/launch/test.launch" />
+
+    <include file="$(find robot_bringup)/launch/px4.launch" />
+
+    <node name='lidar_to_mavros' pkg="lidar_to_mavros" type="lidar_to_mavros" output="screen" />	
+
+	<node name='px4_command' pkg="px4_command" type="ros_nav_quadrotor_node" output="screen" />
+</launch>

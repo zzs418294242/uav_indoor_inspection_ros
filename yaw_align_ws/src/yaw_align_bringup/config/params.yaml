@@ -1,0 +1,26 @@
+# yaw_align_bringup/config/params.yaml
+
+# 模块 1: LiDAR 处理参数
+wall_line_detector:
+  slice:
+    z_center: 0.3
+    z_thickness: 0.2
+  range:
+    min: 0.5
+    max: 6.0
+  ransac:
+    dist_thresh: 0.05
+    min_inliers: 80
+    max_iter: 80
+
+# 模块 2: 逻辑对齐参数
+yaw_alignment_node:
+  buffer_size: 15
+  # 如果 LiDAR 安装有固定偏差，可以在这里加一个 offset
+  lidar_yaw_offset: 0.0 
+
+# 模块 3: 控制参数
+yaw_controller_node:
+  control_rate: 20.0
+  # 目标 frame_id，通常为 map 或 odom
+  target_frame: "map"

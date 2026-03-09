@@ -1,0 +1,2 @@
+lidar_processing:mavros_interface:test_branch:yaw_align_bringup:yaw_alignment
+-DCATKIN_DEVEL_PREFIX=/home/cwkj/cwkj_ws/src/yaw_align_ws/devel -DCMAKE_INSTALL_PREFIX=/home/cwkj/cwkj_ws/src/yaw_align_ws/install -G Unix Makefiles

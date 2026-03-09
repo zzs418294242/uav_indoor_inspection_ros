@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<launch>
+
+  <!-- 1️⃣ USB Camera -->
+  <include file="$(find usb_cam)/launch/usb_cam-test.launch"/>
+
+  <!-- 2️⃣ 延时3秒启动 YOLO -->
+  <include file="$(find yolov8_ros)/launch/yolo_v8.launch"
+           launch-prefix="bash -c 'sleep 3; $0 $@'"/>
+
+  <!-- 3️⃣ 延时5秒启动 RTSP -->
+  <include file="$(find camera_rtsp)/launch/rtsp_streams.launch"
+           launch-prefix="bash -c 'sleep 5; $0 $@'"/>
+
+</launch>

@@ -1,0 +1,19 @@
+<launch>
+    <rosparam command="load" file="$(find yaw_align_bringup)/config/params.yaml" />
+
+    <node pkg="lidar_processing" type="wall_line_detector_node.py" name="wall_line_detector" output="screen">
+        <!-- 可根据实际需要修改 LiDAR 话题名称 -->
+        <remap from="/livox/lidar" to="/livox/lidar"/> 
+    </node>
+
+    <node pkg="yaw_alignment" type="yaw_align_node.py" name="yaw_alignment_node" output="screen" />
+
+    <node pkg="mavros_interface" type="yaw_controller.py" name="yaw_controller_node" output="screen" />
+
+    <!-- 添加 LiDAR 到机体的静态变换 -->
+    <!-- 参数说明: x y z roll pitch yaw parent_frame child_frame -->
+    <!-- 根据实际 LiDAR 安装位置调整前3个参数 -->
+    <node pkg="tf2_ros" type="static_transform_publisher" name="livox_to_base" 
+          args="0 0 0 0 0 0 base_link livox_frame" />
+
+</launch>

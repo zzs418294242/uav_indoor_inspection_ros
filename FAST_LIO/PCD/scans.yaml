@@ -1,0 +1,7 @@
+image: /home/cwkj/cwkj_ws/src/FAST_LIO/PCD/scans.pgm
+resolution: 0.100000
+origin: [-5.600000, -23.800000, nan]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196
+

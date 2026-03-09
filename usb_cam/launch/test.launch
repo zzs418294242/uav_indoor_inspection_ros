@@ -1,0 +1,22 @@
+<!--launch>
+  <node name="usb_cam" pkg="usb_cam" type="usb_cam_node" output="screen" >
+    <param name="video_device" value="/dev/video0" />
+    <param name="image_width" value="640" />
+    <param name="image_height" value="480" />
+    <param name="pixel_format" value="yuyv" />
+    <param name="camera_frame_id" value="usb_cam" />
+    <param name="io_method" value="mmap"/>
+  </node>
+</launch-->
+
+
+<launch>
+  <node name="rtsp_cam" pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device" value="rtsp://192.168.1.110:554" />
+    <param name="image_width" value="640" />
+    <param name="image_height" value="480" />
+    <param name="pixel_format" value="yuyv" /> <!-- 根据需要更改 -->
+    <param name="camera_frame_id" value="rtsp_cam" />
+    <param name="io_method" value="mmap"/> <!-- 根据需要更改 -->
+  </node>
+</launch>

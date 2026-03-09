@@ -1,0 +1,3 @@
+<launch>
+  <node name="qr_code_reader" pkg="qr_code_reader" type="qr_code_reader.py" output="screen"></node>
+</launch>

@@ -1,0 +1,10 @@
+<launch>
+	<node name="vins_fusion" pkg="vins"  type="vins_node" output="screen" args="/home/wheeltec/catkin_ws/src/vins-fusion-gpu/src/VINS-Fusion-gpu/config/euroc/fast_drone_250.yaml" >
+
+	<remap from = "/vins_fusion/odometry"      to = "/mavros/vision_pose/pose"/>
+
+	</node>
+
+	<!-- <node name="loop_fusion" pkg="loop_fusion"  type="loop_fusion_node" args="$(find vins)/../config/fast_drone_250.yaml" output="screen"/> -->
+
+</launch> 

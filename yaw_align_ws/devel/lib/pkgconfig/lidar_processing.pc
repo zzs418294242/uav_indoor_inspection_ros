@@ -1,0 +1,8 @@
+prefix=/home/cwkj/cwkj_ws/src/yaw_align_ws/devel
+
+Name: lidar_processing
+Description: Description of lidar_processing
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

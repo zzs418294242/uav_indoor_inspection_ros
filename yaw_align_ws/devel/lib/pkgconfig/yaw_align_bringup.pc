@@ -1,0 +1,8 @@
+prefix=/home/cwkj/cwkj_ws/src/yaw_align_ws/devel
+
+Name: yaw_align_bringup
+Description: Description of yaw_align_bringup
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

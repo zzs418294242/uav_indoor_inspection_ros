@@ -1,0 +1,18 @@
+<launch> 
+
+    <include file="$(find robot_bringup)/launch/px4.launch" />
+    
+    <include file="$(find livox_ros_driver2)/launch/msg_MID360.launch" />
+    
+    <include file="$(find fast_lio)/launch/mapping_mid360.launch" />
+    
+    <node name='lidar_to_mavros' pkg="lidar_to_mavros" type="lidar_to_mavros" output="screen" />	
+    
+    <include file="$(find yolov8_ros)/launch/yolo_v8_d435.launch" />
+    
+    <include file="$(find object_position)/launch/object_position.launch" />
+    
+    <include file="$(find realsense2_camera)/launch/rs_camera.launch" />
+    
+</launch>
+

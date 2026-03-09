@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>microuav2025</name>
+  <version>0.0.1</version>
+  <description>Micro UAV competition 2025 mission control package</description>
+
+  <maintainer email="wang@todo.todo">wang</maintainer>
+  <license>todo</license>
+
+  <!-- Build tool -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- Build dependencies -->
+  <build_depend>roscpp</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>nav_msgs</build_depend>
+  <build_depend>tf</build_depend>
+  <build_depend>mavros_msgs</build_depend>
+  <build_depend>quadrotor_msgs</build_depend>
+  <build_depend>yolov8_ros_msgs</build_depend>
+
+  <!-- Exported build dependencies -->
+  <build_export_depend>roscpp</build_export_depend>
+  <build_export_depend>std_msgs</build_export_depend>
+  <build_export_depend>geometry_msgs</build_export_depend>
+  <build_export_depend>nav_msgs</build_export_depend>
+  <build_export_depend>tf</build_export_depend>
+  <build_export_depend>mavros_msgs</build_export_depend>
+  <build_export_depend>quadrotor_msgs</build_export_depend>
+  <build_export_depend>yolov8_ros_msgs</build_export_depend>
+
+  <!-- Runtime dependencies -->
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>tf</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>quadrotor_msgs</exec_depend>
+  <exec_depend>yolov8_ros_msgs</exec_depend>
+
+  <export>
+  </export>
+</package>

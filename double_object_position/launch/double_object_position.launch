@@ -1,0 +1,5 @@
+<launch>
+
+    <node name='object_position1' pkg="double_object_position" type="object_position1" output="screen" />
+    <node name='object_position2' pkg="double_object_position" type="object_position2" output="screen" />
+</launch>
